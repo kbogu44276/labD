@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <title>LAB D – Pogoda</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="app">
+    <h1>Aktualna pogoda i prognoza</h1>
+
+    <section class="search">
+        <label for="city-input">Miejscowość:</label>
+        <input
+                type="text"
+                id="city-input"
+                placeholder="np. Szczecin"
+        />
+        <button id="weather-btn">Pogoda</button>
+    </section>
+
+    <section class="results">
+        <div class="current-weather">
+            <h2>Aktualna pogoda</h2>
+            <div id="current-weather-output" class="card empty">
+            </div>
+        </div>
+
+        <div class="forecast-weather">
+            <h2>Prognoza (5 dni)</h2>
+            <div id="forecast-output" class="forecast-grid">
+                <!-- Kafle prognoz pojawią się tutaj -->
+            </div>
+        </div>
+    </section>
+
+    <section class="messages">
+        <p id="error-message" class="error-message"></p>
+    </section>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
